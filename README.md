@@ -10,6 +10,17 @@ The user who posted the link, and **only** that user, can delete the message by 
 A running list of posts is not kept in a separate file, which means that if the bot is ever restarted, it will lose the ability to delete posts made **before** the restart. This could be fixed by giving the posts dictionary its own
 file, but it's outside the scope of what I built the bot for.
 
+## Setting it Up
+Embot requires Python and the Discord/OS libraries. Place your token in a .env file ``DISCORDTKN={your token}`` and set up the bot in the Discord developer portal. To work, the bot requires the following permissions:
+
+- View Channels
+- Send Messages
+- Embed Links
+- Read Message History
+- Add Reactions
+- Manage Messages
+
+
 ### Updating Embed Servers
 Sometimes, embed servers stop working the way they're supposed to. All embed servers can be updated straight from the "embed_link" dictionary.
 
