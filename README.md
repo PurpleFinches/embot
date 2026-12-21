@@ -10,6 +10,17 @@ The user who posted the link, and **only** that user, can delete the message by 
 A running list of posts is not kept in a separate file, which means that if the bot is ever restarted, it will lose the ability to delete posts made **before** the restart. This could be fixed by giving the posts dictionary its own
 file, but it's outside the scope of what I built the bot for.
 
+### Updating Embed Servers
+Sometimes, embed servers stop working the way they're supposed to. All embed servers can be updated straight from the "embed_link" dictionary.
+
+``
+embed_links = {"instagram.com": ("g.oginstagram.com", "Instagram"),
+                   "reddit.com": ("vxreddit.com", "Reddit"),
+                   "tiktok.com": ("tnktok.com", "TikTok"),
+                   "x.com": ("fixvx.com", "Twitter (Formerly X)"),
+                   "twitter.com": ("fixvx.com", "Twitter (Formerly X)")}
+``
+
 ## AI Disclaimer
 AI was **not** used to write this code. I made this as a learning project first and foremost.
 
